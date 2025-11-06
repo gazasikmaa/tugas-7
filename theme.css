@@ -1,0 +1,160 @@
+html,
+body {
+  font-family: "Inter", Arial;
+  margin: 0;
+}
+
+img {
+  display: block;
+}
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header {
+  margin: 20px 0 0 0;
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navigation img {
+  width: 48px;
+  height: 48px;
+}
+
+.navigation a {
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 10px 0 10px;
+}
+
+.button {
+  background-color: #5b20c7;
+  color: #fff;
+  border-radius: 8px;
+  padding: 4px 24px;
+}
+
+span {
+  color: #5b20c7;
+}
+
+.class {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px 0 0 0;
+}
+
+h1 {
+  font-size: 70px;
+}
+.button2 {
+  background-color: #5b20c7;
+  color: #fff;
+  border-radius: 5px;
+  padding: 10px 50px;
+  text-decoration: none;
+  position: relative;
+}
+
+.text {
+  color: #86838b;
+}
+.text:hover {
+  color: #5b20c7;
+}
+.on {
+  position: relative;
+}
+.pict1 {
+  position: relative;
+}
+.pict2 {
+  position: absolute;
+  top: 50px;
+}
+.pict3 {
+  position: absolute;
+  left: 970px;
+  top: 130px;
+}
+
+@media (max-width: 640px) {
+  .header-flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .navigation img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .navigation a {
+    display: block;
+    margin: 8px 0;
+  }
+
+  .class {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .button2,
+  .button {
+    width: 100%;
+    padding: 10px 0;
+  }
+
+    .pict1 {
+    position: relative;
+    z-index: 1;
+  }
+
+  .pict2,
+  .pict3 {
+    position: static;
+    margin-top: 20px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1279px) {
+  .class {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .navigation a {
+    margin: 0 6px;
+  }
+
+  .pict1 {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+  }
+  .button2 {
+    padding: 10px 40px;
+  }
+}
